@@ -1,11 +1,42 @@
-# My profile (sample: replace with your own)
+# My Professional Profile
+# PRACTICE PROFILE - Some experience details are simulated.
 
-This repo is public, so do not put your phone number, email or home address here.
+- Name: Muhammad Awais
+- Location: Lahore, Pakistan
+- Job Preference: Remote jobs in Pakistan and USA
+- Looking For: Junior Python Developer, AI Automation Developer
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Education: Final-semester Software Engineering student.
+
+- Skills:
+  - Python
+  - SQL
+  - Git and GitHub
+  - FastAPI
+  - SQLite
+  - JavaScript
+  - Node.js
+  - React
+  - Express.js
+  - MongoDB
+  - REST APIs
+
+- Projects:
+  - Library Management API using Python, FastAPI and SQLite.
+  - SmartReach AI: AI-powered job outreach automation using Generative AI and Machine Learning.
+  - Backend development projects using Node.js, Express.js and MongoDB.
+
+- Experience:
+  - 6 months of simulated freelance Python scripting experience.
+  - Worked on small Python automation scripts and API development.
+  - Built practice projects using FastAPI and SQLite.
+
 - Languages: Urdu, English
+
+- Preferred Seniority:
+  - Internship
+  - Entry-level
+  - Junior
+
+- Maximum Experience Required: 6 months
+- Minimum Job Match Score: 90%

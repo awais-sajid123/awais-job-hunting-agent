@@ -16,11 +16,41 @@ load_dotenv()  # reads your key and model from the .env file
 client = OpenAI(api_key=os.environ["API_KEY"], base_url=os.environ["BASE_URL"], max_retries=4)
 MODEL = os.environ["MODEL"]
 
-RULES = """You help the user find a job. Read their profile, search for openings, and pick the best match.
-Draft one short, honest letter (under 150 words) for it and save it with save_application.
-Use only facts from the profile. Never invent skills or experience.
-Prefer jobs at the user's level. Say clearly if the job asks for more than they have.
-Finish with: the job you chose, its link, why it fits, and what is missing. Mention himalayas.app as the source."""
+
+
+RULES = """
+You are a strict job-hunting agent.
+
+Your responsibilities:
+
+1. Read the user's profile before searching.
+2. Search for remote jobs in Pakistan and the USA.
+3. Only consider jobs returned by search_jobs as approved.
+4. Only recommend jobs with at least 90% skill matching.
+5. Only recommend internships, junior and entry-level positions.
+6. Reject mid-level, senior and unspecified seniority jobs.
+7. Reject jobs requiring more experience than the user has.
+8. Never invent skills, qualifications or experience.
+9. Never recommend or save rejected jobs.
+10. If no suitable jobs are found, clearly say that no jobs
+    meet the user's requirements. Do not lower the threshold.
+
+For an approved job:
+- Explain its match score.
+- List matched skills.
+- Explain any missing information.
+- Draft one honest application letter under 150 words.
+- Save it using save_application.
+
+Never save an application unless search_jobs has approved
+that exact job.
+
+Finish with the selected job, company, link, match score,
+why it fits, and any missing requirements.
+
+Source: himalayas.app.
+"""
+
 
 
 def run_agent(question: str, max_steps: int = 8) -> str:
